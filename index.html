@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Coast Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*{box-sizing:border-box}body{margin:0;height:100dvh;display:flex;flex-direction:column;font:16px/1.4 system-ui,sans-serif;color:#10233b}
+header{display:flex;gap:8px;align-items:center;padding:8px 14px}h1{font-size:24px;margin:0;flex:1}
+button,select{font:inherit;font-weight:600;min-height:44px;border:0;border-radius:10px;padding:0 14px;background:#eaf3fa;color:#10233b}
+#gps{background:#ff4f1a;color:#1a0800}#map{flex:1;min-height:45%}#list{flex:1;overflow:auto;padding:0 14px 20px}
+.row{display:block;width:100%;text-align:left;background:none;border-bottom:1px solid #d5e1ec;border-radius:0;padding:10px 0;font-weight:400}.row b{font-size:17px}
+.leaflet-popup-content a{display:inline-block;margin:6px 10px 0 0;font-weight:600}small{color:#4d6178}
+</style></head><body>
+<header><h1>Coast Map</h1><button id="gps">Near me</button></header>
+<div id="map"></div>
+<div id="list"><p><select id="sort" aria-label="Sort by"><option value="score">Best for RipStik</option><option value="drop">Biggest drop</option><option value="len">Longest</option><option value="mi">Closest</option></select> <span id="msg"></span></p><div id="rows"></div>
+<p><small>Elevations: USGS 3DEP. Streets: US Census. Many hills are estimates. Pavement and traffic aren't in the data, so check Street View. The RipStik score is our own formula.</small></p></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body></html>
